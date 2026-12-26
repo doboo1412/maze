@@ -1,0 +1,67 @@
+/* The home view opens onto a real pier, with the menu on the seaward side. */
+body[data-mode=home] #panel{background:none;backdrop-filter:none}
+.welcome{position:absolute;inset:0;background:linear-gradient(0deg,#005c8a27,transparent 21%)}
+.homeMenu{position:absolute;left:27%;top:48%;translate:-50% -50%;display:grid;justify-items:center;gap:clamp(18px,4.8vh,48px);width:min(45vw,81vh,760px)}
+.homeMenu h1{width:100%;filter:drop-shadow(0 7px 5px #053f644d);rotate:-4deg}
+.homeMenu img{display:block;width:100%;aspect-ratio:750/356}
+.homeMenu nav{display:flex;flex-direction:column;align-items:center;gap:clamp(14px,2.55vh,25px);width:100%}
+.homeMenu button{position:relative;border:4px solid #fffef5;border-radius:80px;width:57%;gap:.55em;font-weight:900;letter-spacing:.07em}
+.homeMenu .depart{background:linear-gradient(#ffdf57,#ffab18 44%,#ff8616);box-shadow:inset 0 .18em #fff3b394,0 6px #c45414,0 10px 0 #164879,0 15px 19px #02456444;color:white;text-shadow:0 2px 0 #d4520a,0 1px 5px #ee7400;font-size:clamp(18px,min(2.15vw,4.2vh),35px);height:2.71em}
+.homeMenu .depart svg{filter:drop-shadow(0 2px 0 #e47508);width:.91em;height:.91em}
+.homeMenu .choose{font-size:clamp(15px,min(1.62vw,3.1vh),28px);background:linear-gradient(#fff,#fff7e0);color:#164978;box-shadow:0 5px #9bd4df,0 9px #164879,0 12px 16px #00365b44;height:2.85em}
+.homeMenu .choose svg{width:1em;height:1em;color:#08ad9f}
+.homeMenu small{font-size:.69em;letter-spacing:0;color:#087f79}
+.homeTools{display:flex;gap:14px;position:absolute;top:max(23px,env(safe-area-inset-top));right:max(2.4vw,env(safe-area-inset-right),18px);z-index:1}
+.homeTools button{--h:clamp(39px,6.5vh,56px)}
+.helpRows{text-align:left;margin:22px 0}
+.helpRows p{font-weight:600;font-size:14px;line-height:1.7}
+.helpRows b{display:block;font-size:16px;color:#048c81}
+.forTouch{display:none}
+#paces{display:flex;gap:2px;position:absolute;left:50%;translate:-50% 0;bottom:max(env(safe-area-inset-bottom),3.5vh,14px);padding:4px;background:#153e60e8;border:2px solid #fffef3eb;box-shadow:var(--shadow);border-radius:40px;font-size:14px}
+#paces button{border-radius:30px;background:transparent;gap:5px;height:38px;color:#fff;padding:0 14px;transition:background .17s,transform .17s}
+#paces svg{width:20px;height:20px}
+#paces small{font-size:.85em;color:#b5f3f1;font-variant-numeric:tabular-nums}
+#paces [aria-pressed=true]{background:#fff9dc;color:#164361;box-shadow:inset 0 -2px #fcd169}
+#paces [aria-pressed=true] small,#paces [aria-pressed=true] svg{color:#008e88}
+#controls{bottom:calc(max(env(safe-area-inset-bottom),3.5vh,14px) + 62px);padding:8px 19px;font-size:13px}
+@media(max-aspect-ratio:959/1000){
+  .homeMenu{left:50%;top:0;translate:-50% 0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:max(env(safe-area-inset-top),6vh) 0 max(env(safe-area-inset-bottom),4.8vh)}
+  .homeMenu h1{width:min(85vw,50vh)}
+  .homeMenu button{width:min(65vw,39vh)}
+  .homeMenu .depart{font-size:clamp(17px,2.85vh,28px)}
+  .homeMenu .choose{font-size:clamp(15px,2.25vh,23px)}
+  .homeMenu nav{gap:max(16px,2.2vh)}
+  .homeTools{right:12px;top:max(10px,env(safe-area-inset-top));gap:9px}
+  .homeTools button{--h:37px;border-width:2px}
+  .homeTools svg{width:19px;height:19px}
+}
+@media(max-height:570px) and (min-aspect-ratio:96/100){
+  .homeMenu button{border-width:3px;width:66%}
+  .homeMenu .depart{font-size:clamp(15px,4.5vh,23px)}
+  .homeMenu .choose{font-size:clamp(13px,3.8vh,19px)}
+  .homeTools{gap:8px;top:10px}
+  .homeTools button{--h:36px}
+}
+@media(pointer:coarse),(max-width:620px){
+  .forTouch{display:inline}
+  .forKeys{display:none}
+  #paces{font-size:13px}
+  #paces button{height:36px;padding:0 11px;gap:4px}
+  #paces svg{width:17px;height:17px}
+}
+@media(max-width:620px){
+  #paces{bottom:calc(max(6vh,30px) + 125px);padding:3px;font-size:12px}
+  #paces button{height:33px;padding:0 10px}
+}
+@media(max-height:500px) and (min-width:490px){
+  #paces{top:auto;bottom:max(14px,env(safe-area-inset-bottom));padding:3px}
+  #paces button{height:32px;padding:0 9px}
+  #paces svg{display:none}
+}
+@media(max-height:500px) and (max-width:489px){
+  #paces{bottom:auto;top:80px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .homeMenu h1{animation:arrive .51s cubic-bezier(.23,.88,.31,1.21) both}
+  @keyframes arrive{from{transform:translateY(-14%) scale(.87);opacity:0}}
+}

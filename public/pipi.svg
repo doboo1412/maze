@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 104">
+ <defs>
+  <linearGradient id="helmet" x2=".35" y2="1"><stop stop-color="#ffce50"/><stop offset=".64" stop-color="#ff9221"/><stop offset="1" stop-color="#e46713"/></linearGradient>
+  <linearGradient id="glass" x1=".25" y1="0" x2=".75" y2="1"><stop stop-color="#28d2ef"/><stop offset=".48" stop-color="#1984c2"/><stop offset=".49" stop-color="#165e95"/><stop offset="1" stop-color="#103e6b"/></linearGradient>
+  <linearGradient id="fur" x2=".5" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffebce"/></linearGradient>
+  <g id="ear" stroke-linejoin="round"><path d="M27 47C9 21 17 3 24 3S42 14 44 40" fill="url(#fur)" stroke="#934725" stroke-width="2.6"/><path d="M31 36Q18 10 25 10T39 35" fill="#ff9593"/></g>
+  <g id="lens">
+    <circle cx="33" cy="44" r="16" fill="#ffbf40" stroke="#183756" stroke-width="4"/>
+    <circle cx="33" cy="44" r="12" fill="url(#glass)" stroke="#cb700f" stroke-width="1"/>
+    <path d="M25 43Q25 38 32 36M36 36l1 1" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+ </defs>
+ <use href="#ear"/><use href="#ear" transform="translate(100 0) scale(-1 1)"/>
+ <path d="M19 96Q50 72 81 94Q62 109 19 96" fill="#12bcb7" stroke="#175873" stroke-width="2"/>
+ <path d="M10 71Q5 16 51 18Q97 18 90 71Z" fill="url(#helmet)" stroke="#9e5025" stroke-width="3"/>
+ <path d="M8 46L92 40V50L8 56" fill="#143d64"/>
+ <rect x="4" y="53" width="92" height="30" rx="14" fill="#ff7c24" stroke="#994532" stroke-width="3"/>
+ <path d="M14 71Q18 38 49 39T86 71Q87 94 50 94T14 71" fill="url(#fur)" stroke="#a25a36" stroke-width="2.5"/>
+ <g fill="#ff9d95"><ellipse cx="26" cy="78" rx="7" ry="4"/><ellipse cx="74" cy="78" rx="7" ry="4"/></g>
+ <g fill="#112f4f"><ellipse cx="35" cy="71" rx="4.3" ry="6.3"/><ellipse cx="65" cy="71" rx="4.3" ry="6.3"/></g>
+ <g fill="white"><circle cx="34" cy="68.7" r="1.55"/><circle cx="64" cy="68.7" r="1.55"/></g>
+ <path d="M43 80Q46 85 50 79Q54 85 57 80" stroke="#432a32" fill="none" stroke-width="2.3" stroke-linecap="round"/>
+ <path fill="#ef796d" d="M46 76Q50 74 54 76Q50 83 46 76"/>
+ <g transform="rotate(-5 50 44)"><use href="#lens"/><use href="#lens" x="34"/></g>
+</svg>

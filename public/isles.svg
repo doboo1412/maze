@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="356" viewBox="0 0 750 356">
+  <defs>
+    <linearGradient id="soda" x2="0" y2="1">
+      <stop stop-color="#fffad1"/><stop offset=".15" stop-color="#ffe959"/><stop offset=".58" stop-color="#ffcc2a"/><stop offset="1" stop-color="#ff8c1d"/>
+    </linearGradient>
+    <linearGradient id="tide" x2="0" y2="1">
+      <stop stop-color="#ecfffb"/><stop offset=".16" stop-color="#83ffe4"/><stop offset=".63" stop-color="#20e6d4"/><stop offset="1" stop-color="#12bcd0"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x2="0" y2="1">
+      <stop stop-color="#ff9353"/><stop offset="1" stop-color="#ff5934"/>
+    </linearGradient>
+    <g id="foam" stroke="white" stroke-width="4"><circle r="13" fill="#55e4ee"/><ellipse cx="-4.5" cy="-5" rx="2" ry="3" transform="rotate(29)" fill="#fff"/></g>
+    <path id="spark" d="M0-25 Q4-5 20 0 Q4 5 0 25 Q-4 5-20 0 Q-4-5 0-25Z" stroke-linejoin="round" stroke="#fff" stroke-width="4" fill="#ffdc38"/>
+    <g id="letters" text-anchor="middle" font-size="154" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-weight="900" stroke-linejoin="round">
+      <text x="138" y="213" transform="rotate(-10 138 158)">汽</text>
+      <text x="295" y="185" transform="rotate(-4 295 142)">水</text>
+      <text x="455" y="186" transform="rotate(4 455 132)">群</text>
+      <text x="611" y="209" transform="rotate(10 611 145)">岛</text>
+    </g>
+    <clipPath id="left"><path d="M0 0h374v271H0z"/></clipPath>
+    <clipPath id="right"><path d="M374 0h376v271H374z"/></clipPath>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#foam" transform="translate(159 51) scale(1.15)"/>
+    <use href="#foam" transform="translate(195 24) scale(.62)"/>
+    <use href="#foam" transform="translate(685 71) scale(.82)"/>
+    <use href="#foam" transform="translate(657 48) scale(.45)"/>
+    <use href="#spark" transform="translate(70 58) rotate(-10) scale(1.15)"/>
+    <use href="#spark" transform="translate(559 38) rotate(10) scale(1.22)"/>
+    <use href="#spark" transform="translate(727 206) rotate(10) scale(.87)"/>
+    <g stroke="#104887" fill="#104887" stroke-width="40">
+      <use href="#letters" y="13"/><use href="#letters" y="6"/>
+    </g>
+    <use href="#letters" stroke="white" fill="white" stroke-width="29"/>
+    <use href="#letters" stroke="#157193" fill="#157193" stroke-width="11" y="4"/>
+    <g fill="url(#soda)" stroke="#ffb622" stroke-width="5" paint-order="stroke fill" clip-path="url(#left)">
+      <use href="#letters"/>
+    </g>
+    <g fill="url(#tide)" stroke="#34dcca" stroke-width="5" paint-order="stroke fill" clip-path="url(#right)">
+      <use href="#letters"/>
+    </g>
+    <g fill="#e23d31" stroke="#114981" stroke-width="14">
+      <path id="tail" d="M226 254l-109 4 35 32-25 49 110-17zM524 254l109 4-35 32 25 49-110-17z"/>
+    </g>
+    <use href="#tail" fill="#e94d37" stroke="#fffdf2" stroke-width="6"/>
+    <path id="band" d="M187 233Q375 202 563 233L557 316Q375 288 193 316Z" stroke="#114981" stroke-width="20" transform="translate(0 4)"/>
+    <use href="#band" y="-4" fill="url(#ribbon)" stroke="#fffef8" stroke-width="8"/>
+    <g fill="white" font-size="41" font-weight="900" text-anchor="middle" stroke="white" stroke-width="1.5" font-family="PingFang SC,Microsoft YaHei,sans-serif">
+      <text x="290" y="275" transform="rotate(-5 290 275)">海</text><text x="347" y="271">上</text>
+      <text x="403" y="271">迷</text><text x="460" y="275" transform="rotate(5 460 275)">宫</text>
+    </g>
+    <use href="#spark" transform="translate(230 268) rotate(-8) scale(.61)"/>
+    <use href="#spark" transform="translate(520 268) rotate(8) scale(.61)"/>
+    <use href="#foam" transform="translate(36 253) scale(1.09)"/>
+    <use href="#foam" transform="translate(68 288) scale(.52)"/>
+  </g>
+</svg>
